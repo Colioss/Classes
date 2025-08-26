@@ -19,7 +19,6 @@ public class Main {
 
         if (pessoa.isMaiorDeIdade()) {
             System.out.println("Você é maior de idade.");
-
         } else {
             System.out.println("Você é menor de idade.");
         }
